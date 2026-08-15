@@ -44,7 +44,8 @@ $pagina_actual = basename($_SERVER['PHP_SELF']);
                     <span>Mensajes</span>
                 </a>
 
-                <a href="#" class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-500 hover:bg-slate-50 hover:text-slate-800 rounded-xl transition-all">
+                <!-- Ajustes vinculado a perfil.php -->
+                <a href="perfil.php" class="flex items-center gap-3 px-4 py-3 text-sm font-medium <?php echo ($pagina_actual == 'perfil.php') ? 'text-blue-600 bg-blue-50' : 'text-slate-500 hover:bg-slate-50 hover:text-slate-800'; ?> rounded-xl transition-all">
                     <i class="fa-regular fa-gear text-base"></i>
                     <span>Ajustes</span>
                 </a>
@@ -60,7 +61,7 @@ $pagina_actual = basename($_SERVER['PHP_SELF']);
 
     <!-- Botón Salir -->
     <div>
-        <a href="#" class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-500 hover:text-red-600 transition-all">
+        <a href="logout.php" class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-500 hover:text-red-600 transition-all">
             <i class="fa-solid fa-arrow-right-from-bracket"></i>
             <span>Cerrar Sesión</span>
         </a>
